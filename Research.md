@@ -14,6 +14,7 @@ Die ESA könnte [hier](https://www.esa.int/Applications/Observing_the_Earth/ESA_
 
 * [Space helps forests regenerate](https://www.esa.int/Applications/Observing_the_Earth/Space_helps_forests_regenerate)
 * [Tackling drought issues for food security](https://www.esa.int/Applications/Observing_the_Earth/Tackling_drought_issues_for_food_security)
+* [Satellites and machine learning for water management](https://www.esa.int/Applications/Observing_the_Earth/Satellites_and_machine_learning_for_water_management)
+* [Land-cover maps of Europe from the Cloud](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Land-cover_maps_of_Europe_from_the_Cloud)
 
-
-
+[Hier](https://land.copernicus.eu/) und [hier](https://www.eea.europa.eu/highlights/eu-satellite-data-to-be) sind zwei weitere Wege zum selben **Copernicus Projekt**.
