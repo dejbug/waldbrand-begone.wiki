@@ -18,3 +18,28 @@ Die ESA könnte [hier](https://www.esa.int/Applications/Observing_the_Earth/ESA_
 * [Land-cover maps of Europe from the Cloud](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/Land-cover_maps_of_Europe_from_the_Cloud)
 
 [Hier](https://land.copernicus.eu/) und [hier](https://www.eea.europa.eu/highlights/eu-satellite-data-to-be) sind zwei weitere Wege zum selben **Copernicus Projekt**.
+
+
+# Lokales
+
+Rheinland-Pfälzer Wald-Seite; Artikel speziell zum Klimawandel:
+http://www.wald.rlp.de/de/klimawandelwald-rlpde/
+
+Klimawandel Infos:
+http://www.kwis-rlp.de/de/start/
+
+Ditto Klimawandel:
+http://www.klimawandel-rlp.de/de/start/
+
+Helmholz Zentrum für Umweltforschung:
+https://www.ufz.de/
+
+TErrestrial ENvironmental Observation:
+https://www.tereno.net/
+
+UFZ's Data Discovery Portal:
+https://moses-data.gfz-potsdam.de/
+
+Forschungszentren-Verbund REKLIM (Regionale Klimaänderungen):
+https://www.reklim.de/
+
